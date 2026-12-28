@@ -10,7 +10,7 @@
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/Version-v1.4.4-4F63F5?style=flat-square" alt="Version v1.4.4" />
+    <img src="https://img.shields.io/badge/Version-v1.4.5-4F63F5?style=flat-square" alt="Version v1.4.5" />
     <img src="https://img.shields.io/badge/Platform-Web%20PWA%20%7C%20Android%20APK-16A34A?style=flat-square" alt="Web PWA & Android APK" />
     <img src="https://img.shields.io/badge/Sync-Offline--First%20%2B%20Cloud-0284C7?style=flat-square" alt="Offline-First + Cloud" />
     <img src="https://img.shields.io/badge/UI-Arabic%20RTL%20%E2%80%A2%20Light%20%26%20Dark-334155?style=flat-square" alt="Arabic RTL Light & Dark" />
@@ -20,7 +20,7 @@
     <a href="#-النسخة-العربية">العربية</a> •
     <a href="#-english-version">English</a> •
     <a href="https://library-f4-4abf.vercel.app">فتح نسخة الويب (Live Web)</a> •
-    <a href="https://github.com/jalalhmd002-collab/library-apk/raw/main/alhoria-library-latest.apk?v=1.4.4">تحميل تطبيق الأندرويد (APK)</a>
+    <a href="https://github.com/jalalhmd002-collab/library-apk/raw/main/alhoria-library-latest.apk?v=1.4.5">تحميل تطبيق الأندرويد (APK)</a>
   </p>
 </div>
 
@@ -49,7 +49,7 @@
 | المنصة | الرابط / التفاصيل |
 | :--- | :--- |
 | **تطبيق الويب (PWA)** | [https://library-f4-4abf.vercel.app](https://library-f4-4abf.vercel.app) — يعمل مباشرة على المتصفح ويمكن تثبيته على الشاشة الرئيسية |
-| **تطبيق الأندرويد (APK)** | [تحميل `alhoria-library-latest.apk`](https://github.com/jalalhmd002-collab/library-apk/raw/main/alhoria-library-latest.apk?v=1.4.4) — الإصدار `v1.4.4` (`versionCode: 9`) • الحجم `3.33 MB` |
+| **تطبيق الأندرويد (APK)** | [تحميل `alhoria-library-latest.apk`](https://github.com/jalalhmd002-collab/library-apk/raw/main/alhoria-library-latest.apk?v=1.4.5) — الإصدار `v1.4.5` (`versionCode: 10`) • الحجم `3.33 MB` |
 
 > **ملاحظة حول تحديثات الأندرويد:** يُوقَّع كل إصدار جديد بنفس مفتاح الإصدار الثابت، ما يتيح تثبيت التحديث مباشرة فوق التطبيق المثبّت دون حذفه أو فقدان البيانات المحلية.
 
@@ -83,7 +83,7 @@
 | Platform | Link & Details |
 | :--- | :--- |
 | **Live Web App (PWA)** | [https://library-f4-4abf.vercel.app](https://library-f4-4abf.vercel.app) — Runs in any modern browser and supports home-screen installation |
-| **Android App (APK)** | [Download `alhoria-library-latest.apk`](https://github.com/jalalhmd002-collab/library-apk/raw/main/alhoria-library-latest.apk?v=1.4.4) — Version `v1.4.4` (`versionCode: 9`) • Size `3.33 MB` |
+| **Android App (APK)** | [Download `alhoria-library-latest.apk`](https://github.com/jalalhmd002-collab/library-apk/raw/main/alhoria-library-latest.apk?v=1.4.5) — Version `v1.4.5` (`versionCode: 10`) • Size `3.33 MB` |
 
 > **In-Place Android Updates:** Every release APK is signed with the same persistent release keystore, allowing seamless upgrades directly over existing installations without uninstalling or losing local data.
 
